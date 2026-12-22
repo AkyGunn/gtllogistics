@@ -68,6 +68,13 @@ function About() {
 function Contact() {
   return <>
     <main className="contact-page" id="top">
+      <section className="contact-details">
+        <div className="contact-columns">
+          <div className="contact-group"><h3>Kontakt</h3><a href="mailto:marie.korani@gtl.cz">marie.korani@gtl.cz</a><a href="mailto:gtl@gtl.cz">gtl@gtl.cz</a><a href="tel:+420607015869">(+420) 607 015 869</a></div>
+          <div className="contact-group"><h3>Adresa a kontaktní údaje</h3><p>Řecká 1107<br />250 81, Nehvizdy<br />Česká Republika</p></div>
+          <div className="contact-group"><h3>Identifikační údaje</h3><p>IČ: 48534668<br />DIČ: CZ48534668</p></div>
+        </div>
+      </section>
     </main>
     <Footer />
   </>
@@ -87,6 +94,7 @@ function App() {
 }
 
 export default App
+
 
 
 
