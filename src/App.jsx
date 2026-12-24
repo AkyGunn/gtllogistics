@@ -70,7 +70,7 @@ function Contact() {
     <main className="contact-page" id="top">
       <section className="contact-details">
         <div className="contact-columns">
-          <div className="contact-group"><h3>Kontakt</h3><a href="mailto:marie.korani@gtl.cz">marie.korani@gtl.cz</a><a href="mailto:gtl@gtl.cz">gtl@gtl.cz</a><a href="tel:+420607015869">(+420) 607 015 869</a></div>
+          <div className="contact-group"><h3>Kontakt</h3><a href="mailto:info@gtllogistics.cz">info@gtllogistics.cz</a><a href="mailto:obchod@gtllogistics.cz">obchod@gtllogistics.cz</a><a href="mailto:marie.korani@gtllogistics.cz">marie.korani@gtllogistics.cz</a><a href="tel:+420607015869">(+420) 607 015 869</a></div>
           <div className="contact-group"><h3>Adresa a kontaktní údaje</h3><p>Řecká 1107<br />250 81, Nehvizdy<br />Česká Republika</p></div>
           <div className="contact-group"><h3>Identifikační údaje</h3><p>IČ: 48534668<br />DIČ: CZ48534668</p></div>
         </div>
@@ -87,9 +87,9 @@ function App() {
     window.addEventListener('scroll', update, { passive: true })
     return () => window.removeEventListener('scroll', update)
   }, [])
-  const path = window.location.pathname.replace(/\/$/, '')
-  const isAbout = path.endsWith('/about')
-  const isContact = path.endsWith('/contact')
+  const path = window.location.pathname.toLowerCase().replace(/\/$/, '')
+  const isAbout = path.endsWith('/about') || path.endsWith('/o-nas')
+  const isContact = path.endsWith('/contact') || path.endsWith('/kontakt')
   return <div id="top"><Header scrolled={scrolled} />{isContact ? <Contact /> : isAbout ? <About /> : <Home />}</div>
 }
 

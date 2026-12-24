@@ -7,7 +7,7 @@ import { defineConfig } from 'vite'
 const projectDir = dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
-  base: '/gtllogistics/',
+  base: process.env.VITE_BASE_URL || '/',
   plugins: [react()],
   build: {
     rollupOptions: {
